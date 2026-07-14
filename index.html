@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list app</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <div class="container"> 
+        <div class="todo-app">
+            <h2>To-Do List <img src="icon5.jpg" class="icon5"></h2>
+            <div class="row">
+                <input type="text" id="input-box" placeholder="add ur text">
+                <button onclick="addTask()">add</button>
+            </div> 
+            <ul id="list-container">
+                <!--<li>first task</li>
+                <li>second task</li>
+                <li>third task</li>-->
+            </ul>
+        </div>
+    </div>
+<script>
+    listContainer.addEventListener("click", function(e){
+    if(e.target.tagName === "LI"){
+        e.target.classList.toggle("checked");
+    }
+});
+</script>
+<script src="script.js"></script> 
+</body>
+</html>
